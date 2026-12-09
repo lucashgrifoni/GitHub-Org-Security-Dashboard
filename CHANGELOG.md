@@ -4,6 +4,9 @@ All notable changes to this project will be documented in this file.
 
 ## Unreleased
 
+- Updated the development lock to filelock 4.4.1 and certifi 2026.11.20, clearing
+  the advisories that failed the dependency audit.
+
 ## 0.4.0 - 2026-10-16
 
 - Rendered fixture HTML and Markdown syntax as literal text in CommonMark reports,
