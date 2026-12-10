@@ -35,7 +35,7 @@ jobs:
 
       - name: Initialize CodeQL
         # github/codeql-action v4.38.3 pinned to commit SHA
-        uses: github/codeql-action/init@9b3254085494b55a0f7c4c2b3d2d52cc712ce370
+        uses: github/codeql-action/init@915412ff23e8b7659517e607487dbeae018f2934
         with:
           languages: python
           # security-extended over the default suite: this project is about
@@ -48,6 +48,6 @@ jobs:
 
       - name: Perform CodeQL analysis
         # github/codeql-action v4.38.3 pinned to commit SHA
-        uses: github/codeql-action/analyze@9b3254085494b55a0f7c4c2b3d2d52cc712ce370
+        uses: github/codeql-action/analyze@915412ff23e8b7659517e607487dbeae018f2934
         with:
           category: "/language:python"
